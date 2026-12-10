@@ -39,6 +39,7 @@
 <div class="fecha-actualizacion">Última actualización: 10/12/2026</div>
 </div>
 </div>
+        
         <div id="map">
         </div>
         <script src="js/qgis2web_expressions.js"></script>
@@ -79,7 +80,7 @@
         }
         var map = L.map('map', {
             zoomControl:false, maxZoom:28, minZoom:1
-        }).fitBounds([[-39.01754197536169,-64.12078970427629],[-38.97594782000093,-64.06521590724378]]);
+        }).fitBounds([[-39.01417761700366,-64.1165331286212],[-38.972585419695626,-64.06096438934416]]);
         var hash = new L.Hash(map);
         map.attributionControl.setPrefix('<a href="https://github.com/qgis2web/qgis2web" target="_blank">qgis2web</a> &middot; <a href="https://leafletjs.com" title="A JS library for interactive maps">Leaflet</a> &middot; <a href="https://qgis.org">QGIS</a>');
         var autolinker = new Autolinker({truncate: {length: 30, location: 'smart'}});
@@ -345,19 +346,6 @@
                 interactive: true,
             }
                     break;
-                default:
-                    return {
-                pane: 'pane_ImpulsionesCloacales_3',
-                opacity: 1,
-                color: 'rgba(196,205,101,1.0)',
-                dashArray: '',
-                lineCap: 'square',
-                lineJoin: 'bevel',
-                weight: 6.0,
-                fillOpacity: 0,
-                interactive: true,
-            }
-                    break;
             }
         }
         map.createPane('pane_ImpulsionesCloacales_3');
@@ -619,7 +607,7 @@
         {label: '<b>Obras del Plan Director de Cloacas</b>',  selectAllCheckbox: true, children: [
             {label: '<img src="legend/EstacionesElevadorasyobraspuntuales_5.png" /> Estaciones Elevadoras y obras puntuales', layer: layer_EstacionesElevadorasyobraspuntuales_5},
             {label: '<img src="legend/Renovacindecolectoresexistentes_4.png" /> Renovación de colectores existentes', layer: layer_Renovacindecolectoresexistentes_4},
-            {label: 'Impulsiones Cloacales<br /><table><tr><td style="text-align: center;"><img src="legend/ImpulsionesCloacales_3_Impulsión0.png" /></td><td>Impulsión</td></tr><tr><td style="text-align: center;"><img src="legend/ImpulsionesCloacales_3_ImpulsiónExistente1.png" /></td><td>Impulsión Existente</td></tr><tr><td style="text-align: center;"><img src="legend/ImpulsionesCloacales_3_2.png" /></td><td></td></tr></table>', layer: layer_ImpulsionesCloacales_3},
+            {label: 'Impulsiones Cloacales<br /><table><tr><td style="text-align: center;"><img src="legend/ImpulsionesCloacales_3_Impulsión0.png" /></td><td>Impulsión</td></tr><tr><td style="text-align: center;"><img src="legend/ImpulsionesCloacales_3_ImpulsiónExistente1.png" /></td><td>Impulsión Existente</td></tr></table>', layer: layer_ImpulsionesCloacales_3},
             {label: '<img src="legend/Nuevasredescloacales_2.png" /> Nuevas redes cloacales', layer: layer_Nuevasredescloacales_2},
             {label: '<img src="legend/AmpliacindePlantaDepuradora_1.png" /> Ampliación de Planta Depuradora', layer: layer_AmpliacindePlantaDepuradora_1},]},
             {label: "Google Hybrid", layer: layer_GoogleHybrid_0},]
